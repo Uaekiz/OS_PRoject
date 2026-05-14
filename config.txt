@@ -1,0 +1,6 @@
+Buffer A[22]
+Buffer B[12]
+P1>A 100
+A>C1 150
+B>C3>A 200
+P2>B 120
