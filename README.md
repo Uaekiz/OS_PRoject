@@ -12,3 +12,4 @@ This project implements a multithreaded concurrent system with producer and cons
 To compile the project, navigate to the project root directory and run the following command:
 ```bash
 make
+./os_project experiment_.txt
